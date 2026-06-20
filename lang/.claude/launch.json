@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "newchatbot",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 5173,
+      "cwd": "C:\\Users\\le\\OneDrive\\Desktop\\work\\2025-2026-second-term\\Spring Boot\\code\\lang\\newchatbot"
+    }
+  ]
+}
